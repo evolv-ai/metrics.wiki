@@ -8,7 +8,7 @@ The following values are valid for source
 - expression: [Source Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
 - extension: [Source Extention]()
 - query: [Source Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
-- localStorage: [Source localStorage]
+- localStorage: [Source localStorage]()
 - sessionStorage: [Source sessionStorage]()
 - on-async: [Source on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
 - promise: coming soon...
