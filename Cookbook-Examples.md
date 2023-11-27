@@ -1,9 +1,9 @@
 
 
 
-- [Google UTM Campaigns](UTM-Example)
-- [Referrers for social and search](Referrer-Example)
+- [Google UTM Campaigns](Example:-UTM)
+- [Referrers for social and search](Example:-Referrer)
 
-- [Macro Integrations](Macro-Examples)
- - [Segment Integration](Segment-Examples)
+- [Macro Integrations](Macros)
+ - [Segment Integration](Example:-Segment)
 
