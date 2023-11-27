@@ -1,0 +1,1 @@
+There are two values that are valid for an action field. The default is bind and specifies that the goal of the metric is to bind a value to an attribute in the context. The alternative value for action is event that indicates that the metric is intended to be recorded as an event.
