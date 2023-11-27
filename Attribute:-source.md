@@ -1,7 +1,6 @@
 Source is a key attribute that specifies where the data for a metric will come from
 
-The following values are valid for source
-
+The following are possible values for the source attribute:
 
 - cookie: [Source Cookie]()
 - dom: [Source Dom](https://github.com/evolv-ai/metrics/wiki/Source:-dom)
