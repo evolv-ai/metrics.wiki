@@ -4,7 +4,7 @@ Welcome to the metrics wiki!
 - [Macro Integrations](Macro-Examples)
 - [Segment Integration](Segment-Examples)
 
--[Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
+- [Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
 
 
 
