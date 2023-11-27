@@ -3,7 +3,7 @@ Source is used with the `key` attribute to specify where the data for a metric w
 The following are possible values for the source attribute:
 
 
-Source | Key (usage) | Link
+Source | Key (usage) | Wiki Link
 -- | -- | --
 query | name of query parameter | [Source Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
 expression | js expression | [Source Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
