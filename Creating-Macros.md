@@ -13,15 +13,15 @@ When this is done
 
 
 And then used in a metric as:
-
-{
+```
+  {
     "macro": "click-event",
     "source": "button.cta",
     "tag": "clicked.button-cta"
-}
-
+  }
+```
 This would result in the following evaluation:
-
+```
 {
     "source": "dom",
     "on": "click",
@@ -29,5 +29,4 @@ This would result in the following evaluation:
     "source": "button.cta",
     "tag": "clicked.button-cta"
 }
-
-
+```
