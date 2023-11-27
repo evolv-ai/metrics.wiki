@@ -1,7 +1,7 @@
 
 
 
-- [Google UTM Campaigns](Example:-UTM)
+- [Google UTM Campaigns](Example:UTM)
 - [Referrers for social and search](Example:-Referrer)
 
 - [Macro Integrations](Macros)
