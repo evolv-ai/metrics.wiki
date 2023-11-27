@@ -1,4 +1,4 @@
-Source is a key attribute that specifies where the data for a metric will come from
+Source is a key attribute that specifies where the data for a metric will come from.
 
 The following are possible values for the source attribute:
 
