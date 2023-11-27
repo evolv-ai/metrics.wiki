@@ -1,0 +1,3 @@
+The on attribute provides a way of listening to a specific dom events before processing the metric. This currently supports listening to dom elements. If the source is dom and there is no event to listen to, then the metric will apply as soon as the element is available in the dom.
+
+In addition to the standard dom element events, there is also a special iframe:focus event to observe iframe engagement.
