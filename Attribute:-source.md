@@ -1,14 +1,20 @@
-Source is a key attribute that specifies where the data for a metric will come from.
+Source is used with the `key` attribute to specify where the data for a metric will come from.
 
 The following are possible values for the source attribute:
 
-- cookie: [Source Cookie](https://github.com/evolv-ai/metrics/wiki/Source:-cookie)
-- dom: [Source Dom](https://github.com/evolv-ai/metrics/wiki/Source:-dom)
-- expression: [Source Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
-- extension: [Source Extention](https://github.com/evolv-ai/metrics/wiki/Source:-extension)
-- query: [Source Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
-- localStorage: [Source localStorage](https://github.com/evolv-ai/metrics/wiki/Source:-localStorage)
-- sessionStorage: [Source sessionStorage](https://github.com/evolv-ai/metrics/wiki/Source:-sessionStorage)
-- on-async: [Source on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
-- promise: coming soon...
+
+Source | Key (usage) | Link
+-- | -- | --
+query | name of query parameter | [Source Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
+expression | js expression | [Source Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
+cookie | cookie name | [Source Cookie](https://github.com/evolv-ai/metrics/wiki/Source:-cookie)
+localStorage | localStorage key | [Source localStorage](https://github.com/evolv-ai/metrics/wiki/Source:-localStorage)
+sessionStorage | sessionStorage key | [Source sessionStorage](https://github.com/evolv-ai/metrics/wiki/Source:-sessionStorage)
+dom | css selector | [Source Dom](https://github.com/evolv-ai/metrics/wiki/Source:-dom)
+extension | name of extension | [Source Extention](https://github.com/evolv-ai/metrics/wiki/Source:-extension)
+on-async | expression to async function | [Source on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
+promises | coming soon... |
+
+
+
 
