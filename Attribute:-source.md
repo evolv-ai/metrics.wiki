@@ -1,13 +1,15 @@
+Source is a key attribute that specifies where the data for a metric will come from
+
+The following values are valid for source
 
 
-
-query | name of query parameter | The value of the query parameter within the url
--- | -- | --
-expression | js expression | An expression
-cookie | cookie name | Return value of cookie
-localStorage | localStorage key | Return value of localStorage key
-sessionStorage | sessionStorage key | Return value of sessionStorage key
-dom | css selector | Returns found if dom element exists on page
-jqdom | jquery selector | Returns found if dom element exists on page
-extension | name of extension | Currenty only one extension distribution: tracks a random value between 0-100 that persists for user
+- cookie: [Source Cookie]()
+- dom: [Source Dom](https://github.com/evolv-ai/metrics/wiki/Source:-dom)
+- expression: [Source Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
+- extension: [Source Extention]()
+- query: [Source Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
+- localStorage: [Source localStorage]
+- sessionStorage: [Source sessionStorage]()
+- on-async: [Source on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
+- promise: coming soon...
 
