@@ -1,0 +1,1 @@
+The `when` attribute contains a regular expression as a string and the parent metric's value must pass the regular expression before the current metric or any of its decendants are applied.
