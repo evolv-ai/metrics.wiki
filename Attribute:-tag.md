@@ -6,17 +6,20 @@ The `tag` attribute specifies the identifier of the metric (the same tag can be 
 ### for bind
 ```
 {
+  "source": "expression",
+  "key": "window.data.productName",
+  "action": "bind",
+  "tag": "product.name"
 }
-
-
-
 ```
 
 ### for event
 ```
 {
+  "source": "dom",
+  "key": "button",
+  "action": "event",
+  "on": "click",
+  "tag": "button.clicked"
 }
-
-
-
 ```
