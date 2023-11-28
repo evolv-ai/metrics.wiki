@@ -20,7 +20,7 @@ And then used in a metric as:
     "tag": "clicked.button-cta"
   }
 ```
-This would result in the following evaluation:
+This would result in the following evaluation for the metric:
 ```
 {
     "source": "dom",
