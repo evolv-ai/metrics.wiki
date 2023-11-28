@@ -1,4 +1,4 @@
-The `map` is used for a "bind" `action`. It provides a mechanism to reduce a value to specific set of discreet values. 
+The `map` is used for a "bind" `action`. It provides a mechanism to reduce a value to specific set of discreet values. Unlike the [`apply`](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) attribute, `map` must have a `tag` attribute set at the same level. It is not used as an inheritance mechanism.
 
 It is represented as an array of objects that allows the value of the attribute to be transformed. Those mappings each have 2 json keys:
 
