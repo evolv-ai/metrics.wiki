@@ -11,6 +11,7 @@ It supports the following value types:
   - {"operator": ">=", "value": 10}: matches on values greater or equal to 10
 
 
+The `when` attribute can appear in metrics nested in [`apply`](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) or [`map`](https://github.com/evolv-ai/metrics/wiki/Attribute:-map) arrays.
 
 ### Example
 
