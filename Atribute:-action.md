@@ -1,1 +1,6 @@
-There are two values that are valid for an action field. The default is bind and specifies that the goal of the metric is to bind a value to an attribute in the context. The alternative value for action is event that indicates that the metric is intended to be recorded as an event.
+The `action` attribute allows a metric to be recorded as an event or audience attribute. The following are the valid values:
+
+- "bind": Specifies that a metric is to be bound to an audience attribute. This is the default value.
+- "event": Specifies that a metric is to be recorded as an event
+
+In either of these cases, the `tag` attribute will specify the attribute to be bound to or the event id.
