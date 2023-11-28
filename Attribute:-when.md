@@ -53,6 +53,20 @@ The `when` attribute can appear in metrics nested in [`apply`](https://github.co
 
 #### For numeric
 ```
-
+{           
+    "source": "dom"     
+    "key": "form select.amount",
+    "type": "number",
+    "on": "change",
+    "extract": {
+        "attribute": "value",
+        "parse": "[0-9,]+.?$"
+    },
+    "apply": [
+        {"tag": "request.amount", "action": "bind" },
+        {"tag": "below-ten.requested", "action": "event",  "when" : {"operator": "<", "value": 10000}},
+        {"tag": "above-ten.requested", "action": "event", "when" : {"operator": ">=", "value": 10000}}
+    ]
+}
 ```
 
