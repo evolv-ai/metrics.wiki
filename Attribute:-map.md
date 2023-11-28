@@ -2,3 +2,21 @@ The map is represented as an array of objects that allows the value of the attri
 
 - when - a regex for testing the attribute value against
 - value - the new value to be bound to the attribute when conditional is met
+
+
+### Example
+```
+{
+    "source": "expression",
+    "key": "document.referrer",
+    "type": "string",
+    "tag": "referrer.searchEngine",
+    "map": [
+        {"when": "google.com",     "value": "google"},
+        {"when": "bing.com",       "value": "bing"},
+        {"when": "search.yahoo",   "value": "yahoo"},
+        {"when": "yandex.com",     "value": "yandex"},
+        {"when": "duckduckgo.com", "value": "duckduckgo"}
+    ]
+}
+```
