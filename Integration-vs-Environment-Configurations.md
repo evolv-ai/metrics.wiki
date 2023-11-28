@@ -20,4 +20,4 @@ Adding configuration at the integration level is good to capture things like boi
 }
 ```
 
-Another item that is good to capture is macros within a `defmacros` section. [Macros](https://github.com/evolv-ai/metrics/wiki/Creating-Macros)
+Another item that is good to capture is macros within a `defmacros` section. [Macros](Macros)
