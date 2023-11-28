@@ -3,7 +3,7 @@ The `tag` attribute specifies the identifier of the metric (the same tag can be 
 
 ## Examples
 
-### for bind
+### For bind
 ```
 {
   "source": "expression",
@@ -13,7 +13,7 @@ The `tag` attribute specifies the identifier of the metric (the same tag can be 
 }
 ```
 
-### for event
+### For event
 ```
 {
   "source": "dom",
