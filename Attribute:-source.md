@@ -1,6 +1,6 @@
-Source is used with the `key` attribute to specify where the data for a metric will come from.
+The `source` attribute is used with the `key` attribute to specify where the data for a metric will come from.
 
-The following are possible values for the source attribute:
+The following are possible values for the `source attribute:
 
 
 Source | Key (usage) | Wiki Link
