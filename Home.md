@@ -18,6 +18,7 @@ If a metric and all of its decendents should only be applied when a condition is
 - [Cookbook Examples](Cookbook-Examples)
 - [Macros](Macros)
 - [Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
+- [Diagnosing](Diagnosing)
 
 
 
