@@ -13,7 +13,7 @@ sessionStorage | sessionStorage key | [Source: sessionStorage](https://github.co
 dom | css selector | [Source: dom](https://github.com/evolv-ai/metrics/wiki/Source:-dom)
 extension | name of extension | [Source: extention](https://github.com/evolv-ai/metrics/wiki/Source:-extension)
 on-async | expression to async function | [Source: on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
-promises | coming soon... |
+promise | coming soon... |
 
 
 
