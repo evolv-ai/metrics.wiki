@@ -19,3 +19,11 @@ In either of these cases, the `tag` attribute will specify the attribute to be b
 
 #### event
 ```
+{
+  "source": "dom",
+  "key": "button",
+  "action": "event",
+  "on": "click",
+  "tag": "button.clicked"
+}
+```
