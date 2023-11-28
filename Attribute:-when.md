@@ -1,4 +1,15 @@
-The `when` attribute contains a regular expression as a string and the parent metric's value must pass the regular expression before the current metric or any of its decendants are applied.
+The `when` attribute provides a mechanism to activate a metric or set of metrics conditionally. The `when` clause must be satisfied bofore the current metric or any of its decendants are applied.
+
+It supports the following value types: 
+- string: Is used as regex to apply to a value of `type` string
+- number: Is used for an exact match on a value of `type` number
+- boolean: Is used for an exact match on a value of `type` boolean
+- object: Is used to provide a match on a value of `type` number with following options:
+  - {"operator": "<", "value": 10}: matches on values less than 10
+  - {"operator": "<=", "value": 10}: matches on values less than or equal to 10
+  - {"operator": ">", "value": 10}: matches on values greater than 10
+  - {"operator": ">=", "value": 10}: matches on values greater or equal to 10
+
 
 
 ### Example
