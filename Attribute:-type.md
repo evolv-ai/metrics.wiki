@@ -6,3 +6,10 @@ If a type attribute is specified, its value represents the type of the value of 
 - number
 - string
 - array
+
+### Useful links
+
+- [when](https://github.com/evolv-ai/metrics/wiki/Attribute:-when)
+- [map](https://github.com/evolv-ai/metrics/wiki/Attribute:-map)
+- [extract](https://github.com/evolv-ai/metrics/wiki/Attribute:-extract)
+- [Action: bind](https://github.com/evolv-ai/metrics/wiki/Action:-bind)
