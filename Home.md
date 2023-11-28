@@ -12,7 +12,7 @@ Inheritance is the idea of passing down common information (defined as attribute
 If a metric and all of its decendents should only be applied when a condition is met, you can use the when attribute. If the value is a string, it will be treated as a regex that will need to match the parent metric before the current metric and it's decendents are applied. If the value is an object, it must contain an operator and a value that will be used to validate that the parent metric satisfies before the current metric and its scendents are applied. The options for operator current are for numeric and can be one of "<", ">", "<=", or ">=".
 
 
-## Helpful links in understanding the details of metric configurations
+## Helpful links on metric configurations
 - [Attributes](Attributes)
 - [Sources](https://github.com/evolv-ai/metrics/wiki/Attribute:-source)
 
