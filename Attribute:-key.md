@@ -3,9 +3,7 @@
 The `key` attribute specifies where to get the value from the specific source as specified in the `source` attribute.
 
 
-The `source` attribute is used with the `key` attribute to specify where the data for a metric will come from.
-
-The following table explains the possible values for the `source` attribute.
+The following table explains the `key` attribute for possible values of the `source` attribute.
 
 
 Source | Key (usage) | Wiki Link
