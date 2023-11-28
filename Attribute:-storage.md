@@ -1,4 +1,4 @@
-# Storage for caching
+The `storage` is used to specify where a value should be cached in order for it to be applied across pages.
 
 The `storage` is an object indicating that the value should be cached with the following options:
 * key - a required key that indicates the key to store and retrieve from storage (The integration will prefix this key with `evolv:` )
@@ -12,5 +12,13 @@ The `storage` is an object indicating that the value should be cached with the f
 ## Example
 
 ```
-
+{
+   "source": "dom",
+   "on": "click",
+   "tag": "add-to-cart.count", 
+   "action": "bind",
+   "value": 1, 
+   "type": "number",
+   "storage": {"type": "local", "key": "atc-count", "resolveWith": "sum"}
+}
 ```
