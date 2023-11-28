@@ -22,3 +22,6 @@ It is represented as an array of objects that allows the value of the attribute 
     ]
 }
 ```
+
+#### notes
+In this example, referrer.searchEngine will only be bound if the `document.referrer` matches one of the 5 `when` clauses. 
