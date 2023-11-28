@@ -5,8 +5,8 @@ The following table explains the possible values for the `source` attribute.
 
 Source | Key (usage) | Wiki Link
 -- | -- | --
-query | name of query parameter | [Source: Query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
-expression | js expression | [Source: Expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
+query | name of query parameter | [Source: query](https://github.com/evolv-ai/metrics/wiki/Source:-query)
+expression | js expression | [Source: expression](https://github.com/evolv-ai/metrics/wiki/Source:-expression)
 cookie | cookie name | [Source: Cookie](https://github.com/evolv-ai/metrics/wiki/Source:-cookie)
 localStorage | localStorage key | [Source: localStorage](https://github.com/evolv-ai/metrics/wiki/Source:-localStorage)
 sessionStorage | sessionStorage key | [Source: sessionStorage](https://github.com/evolv-ai/metrics/wiki/Source:-sessionStorage)
