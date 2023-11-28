@@ -1,4 +1,3 @@
-# Attributes
 Attributes are used to define the metrics. A metric can be abstract or concrete. The main requirements for concrete metrics, are objects that contain tag, source and key.
 
 
