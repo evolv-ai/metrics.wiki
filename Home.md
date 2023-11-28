@@ -15,11 +15,8 @@ If a metric and all of its decendents should only be applied when a condition is
 ## Helpful links on metric configurations
 - [Attributes](Attributes)
 - [Sources](https://github.com/evolv-ai/metrics/wiki/Attribute:-source)
-
 - [Cookbook Examples](Cookbook-Examples)
-  - [Macro Integrations](Macro-Examples)
-  - [Segment Integration](Segment-Examples)
-
+- [Macros](Macros)
 - [Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
 
 
