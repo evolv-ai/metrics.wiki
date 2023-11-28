@@ -1,0 +1,1 @@
+When diagnosing on a website page, you can type `window.evolv.metrics` to see a list of metrics already `executed` on the page and the metrics that are `evaluating` on the page.
