@@ -4,3 +4,18 @@ The `action` attribute allows a metric to be recorded as an event or audience at
 - "event": Specifies that a metric is to be recorded as an event
 
 In either of these cases, the `tag` attribute will specify the attribute to be bound to or the event id.
+
+### Examples
+
+#### bind
+```
+{
+  "source": "expression",
+  "key": "window.data.productName",
+  "action": "bind",
+  "tag": "product.name"
+}
+```
+
+#### event
+```
