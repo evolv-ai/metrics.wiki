@@ -1,6 +1,6 @@
 The `apply` attribute is the mechanism to specify all descendant metrics that will inherit the current Abstract metric's attributes. 
 
-It also allows those metrics to include a `when` clause similar to map. However, the `when` clauses are not nesseccary and `apply` can contain many levels of nested bind and event metrics.
+It also allows those metrics to include a [`when`](https://github.com/evolv-ai/metrics/wiki/Attribute:-when) clause similar to [`map`](https://github.com/evolv-ai/metrics/wiki/Attribute:-map). However, the `when` clauses are not necessary (as they are for `map`) and `apply` can contain many levels of nested bind and event metrics.
 
 ### Examples
 
