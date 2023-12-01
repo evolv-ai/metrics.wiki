@@ -20,3 +20,25 @@ Page load events
 ```
 
 
+CTA click events
+
+```
+{
+  "source": "dom",
+  "on": "click",
+  "action": "event",
+  "apply": [
+    {
+       "source": "button.add-to-cart",
+       "tag": "click.cta.add-to-cart"
+    },
+    {
+       "source": "button.checkout",
+       "tag": "click.cta.checkout"
+    }
+  ]
+}
+```
+
+
+
