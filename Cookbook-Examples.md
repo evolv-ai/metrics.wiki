@@ -6,6 +6,6 @@
 - [Funnel Pogression](https://github.com/evolv-ai/metrics/wiki/Example:-Progression)
 - [Macro Integrations](Macros)
 - [Segment Integration](https://github.com/evolv-ai/metrics/wiki/Example:-Segment)
-- [Simple DOM](https://github.com/evolv-ai/metrics/wiki/Example:-DOM)
+- [Common Events](https://github.com/evolv-ai/metrics/wiki/Example:-Common-events)
 - [Complex DOM](https://github.com/evolv-ai/metrics/wiki/Example:-Complex-DOM)
 
