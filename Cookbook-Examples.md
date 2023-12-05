@@ -7,5 +7,5 @@
 - [Macro Integrations](Macros)
 - [Segment Integration](https://github.com/evolv-ai/metrics/wiki/Example:-Segment)
 - [Common Events](https://github.com/evolv-ai/metrics/wiki/Example:-Common-events)
-- [Complex DOM](https://github.com/evolv-ai/metrics/wiki/Example:-Complex-DOM)
+- [Complex Metrics](https://github.com/evolv-ai/metrics/wiki/Example:-Complex-Metrics)
 
