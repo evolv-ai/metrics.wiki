@@ -2,12 +2,7 @@ Specifies an explicit value when using action [`bind`](https://github.com/evolv-
 
 A [`default`](https://github.com/evolv-ai/metrics/wiki/Attribute:-default) can be used to specify a value to use for a metric in case one is not found.
 
-### Example
-```
-{
 
-}
-```
 
 
 ### Useful links
