@@ -7,4 +7,4 @@ It also allows those metrics to include a [`when`](https://github.com/evolv-ai/m
 - [Inheritance](https://github.com/evolv-ai/metrics/wiki/Inheritance)
 - [Funnel Pogression](https://github.com/evolv-ai/metrics/wiki/Example:-Progression)
 - [Google UTM Campaigns](https://github.com/evolv-ai/metrics/wiki/Example:-UTM)
-- [Complex DOM](https://github.com/evolv-ai/metrics/wiki/Example:-dom)
+- [Complex Metrics](https://github.com/evolv-ai/metrics/wiki/Example:-Complex-Metrics)
