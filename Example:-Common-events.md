@@ -29,11 +29,11 @@ CTA click events
   "action": "event",
   "apply": [
     {
-       "source": "button.add-to-cart",
+       "key": "button.add-to-cart",
        "tag": "click.cta.add-to-cart"
     },
     {
-       "source": "button.checkout",
+       "key": "button.checkout",
        "tag": "click.cta.checkout"
     }
   ]
