@@ -12,8 +12,7 @@ cookie | cookie name | [Source: cookie](https://github.com/evolv-ai/metrics/wiki
 localStorage | localStorage key | [Source: localStorage](https://github.com/evolv-ai/metrics/wiki/Source:-localStorage)
 sessionStorage | sessionStorage key | [Source: sessionStorage](https://github.com/evolv-ai/metrics/wiki/Source:-sessionStorage)
 extension | name of extension | [Source: extention](https://github.com/evolv-ai/metrics/wiki/Source:-extension)
-on-async | expression to async function | [Source: on-async](https://github.com/evolv-ai/metrics/wiki/Source:-on-async) 
-promise | coming soon... |
+on-async | expression to async function | This is deprecated "expression" should be used instead
 
 
 ## Examples
