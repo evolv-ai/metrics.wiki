@@ -7,11 +7,30 @@ It can be used for simple expressions to extract window.location.pathname
   "key": "window.location.pathname"
 ```
 
-## Array
-Expressions can also include array processing/traversals. The operations for array processing are:
- - :join - parameter is delimeter for the join 
- - :at - arameter is index for the array
- - :sum - for getting the sum of numeric values embedded in the array elements. Does not take parameter
+## Sync vs Async
+If an expression based metric has an attribute value for `on` and the expression evaluates to a function, then that function will be treated as async and the value of the `on` will be used as the first argument. Promise type patterns can be used if `:promise` follows the async function - more on that below.
+
+Here is an example of an async call for checking events on the `document` object.
+
+```
+  "expression": "source",
+  "key": "document.addEventListener",
+  "on": "my-event-ondocument"
+```
+
+## Operators
+Expressions can include special operators defined by `:`. Whenever these are used, they are specific to the type of value to the prior part of the expression. The following operators are supported:
+
+
+
+Operator | Type | Description
+-- | -- | --
+:join    | array | parameter is delemeter for the join 
+:at      | array | parameter is index for the array
+:sum     | array | for getting the sum of numeric values embedded in the array elements. Does not take parameter
+:filter  | array | for filtering the contents of an array. the ':sum' and `:join` automatically filter based on presence of chained expression to right.
+:is      | any   | takes a parameter to check conditionality against for use in `:filter`
+:promise | function | specifies how async function is invoked.
 
 
 
