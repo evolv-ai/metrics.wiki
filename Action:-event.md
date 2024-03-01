@@ -7,8 +7,9 @@ When an action is specified as an `event`, an Evolv event will be created using 
 {
   "source": "dom",
   "key": "button",
-  "action": "event",
   "on": "click",
+
+  "action": "event",
   "tag": "button.clicked"
 }
 ```
