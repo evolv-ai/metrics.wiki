@@ -3,5 +3,5 @@ The `extract` attribute provides a way of extracting values from the metric. Thi
 Current attributes include:
  - `attribute` - for a dom element attribute to extract
  - `parse` - for a regexp that will be used to cull the attribute for the desired conversion
- - `expression` - for an expression to be used when evaluating an event's parameters
+ - `expression` - for expression to be used as a path to a specific value from object or json
 
