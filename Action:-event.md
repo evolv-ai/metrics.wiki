@@ -13,3 +13,15 @@ When an action is specified as an `event`, an Evolv event will be created using 
   "tag": "button.clicked"
 }
 ```
+
+### Creating an event when any button is clicked
+```
+{
+  "source": "dom",
+  "key": "button",
+  "on": "click",
+
+  "action": "event",
+  "tag": "button.clicked"
+}
+```
