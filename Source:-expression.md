@@ -3,7 +3,7 @@ The `expression` source value allows for expressions to be specified in the `key
 ## Simple
 It can be used for simple expressions to extract window.location.pathname 
 ```
-  "expression": "source",
+  "source": "expression",
   "key": "window.location.pathname"
 ```
 
@@ -13,7 +13,7 @@ If an expression based metric has an attribute value for `on` and the expression
 Here is an example of an async call for checking events on the `document` object.
 
 ```
-  "expression": "source",
+  "sounce": "expression",
   "key": "document.addEventListener",
   "on": "my-event-ondocument"
 ```
@@ -37,14 +37,14 @@ Operator | Type | Description
 Here is an example for pulling the `event` attribute from each element in the dataLayer array. It will then join the event values into a string joined by the delimiter specified (default is :join(|)). If there is an element that does not contain an event value it will not included.
 
 ```
-  "expression": "source",
+  "source": "expression",
   "key": "window.dataLayer:join.event"
 ```
 
 Here is an example for pulling the `cartItem.amount` from each element in the dataLayer array. It will then sum the numeric values. It will ignore any element that does not contain `cartItem.amount`.
 
 ```
-  "expression": "source",
+  "source": "expression",
   "key": "window.dataLayer:sum.cartItem.amount"
 ```
 
