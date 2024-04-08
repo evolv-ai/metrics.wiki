@@ -17,6 +17,7 @@ Attributes are used to define the metrics. A metric can be abstract or concrete.
 * [storage](https://github.com/evolv-ai/metrics/wiki/Attribute:-storage) - Specifies that the value of a `bind` action should be cached for reference on downline pages.
 * [default](https://github.com/evolv-ai/metrics/wiki/Attribute:-default) - Specifies the value to bind to a metric when it is unable to find the value indicated by `key`.
 * [poll](https://github.com/evolv-ai/metrics/wiki/Attribute:-poll) - Allows the system to wait for some period of time and coninue trying to extract a value.
+* [combination](https://github.com/evolv-ai/metrics/wiki/Attribute:-combination) - Allows 2 numeric values (from different source/key) to be used to calculate a metric value.
 * [macro](https://github.com/evolv-ai/metrics/wiki/Attribute:-macro) - Allows groups of attributes to be packaged and reused.
 
 ## Other non metrics attributes include:
