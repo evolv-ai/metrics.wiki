@@ -10,8 +10,6 @@ The minimal requirements for any metric are to specify how and where a value
 ### Hierarchical Structure Evaluation
 The main mechanism for structuring metrics is through the [apply](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) attribute. Each object inside the apply array represent children of the current metric. 
 
-### [Hierarchical Evaluation]
-
 
 ### [Inheritance](Inheritance)
 Inheritance is the idea of passing down common information (defined as attributes) to descendants of the current metric. The descendants can override the inherited attributes (and this is needed if you want to use Conditions). The mechanism of a metric passing inherited values is through the use of the apply attribute. When apply is present, the current metric is classified as an Abstract Metric.
