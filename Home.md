@@ -1,14 +1,34 @@
 # Welcome to the metrics wiki!
 
-The Metrics integration will allow you to define how events are fired and how values are assigned to audience attributes within Evolv. To select whether a metric is intended as an event or audience attribute, use the [Attribute: action](https://github.com/evolv-ai/metrics/wiki/Atribute:-action)
+The Metrics integration will allow you to define how events are fired and how values are assigned to audience attributes within Evolv. To select whether a metric is intended as an event or audience attribute, use the [Attribute: action](https://github.com/evolv-ai/metrics/wiki/Atribute:-action). 
+
+## Event
+To define an event metric the [tag](https://github.com/evolv-ai/metrics/wiki/Attribute:-tag) is used to specify the key in the manger that the event will count towards. A simple example of an event would be:
+
+`{`
+  `"action": "event",`
+  `"tag": "page-load"`
+`}`
+
+## Audience Attribute
+To define an audience attribute metric the [tag](https://github.com/evolv-ai/metrics/wiki/Attribute:-tag) will be used to specify the audience filed (it is recommended that you structure your fields with '.' delimiters). In addition, you will need to specify a [source](https://github.com/evolv-ai/metrics/wiki/Attribute:-source) to let the integration know where to pull the value from as well as specifying a [key](https://github.com/evolv-ai/metrics/wiki/Attribute:-key) to indicate what specific source you want to get the value from. A simple example of a audience value would be:
+
+`{`
+  `"action": "bind",`
+  `"tag": "user.language"`
+  `"source": "expression",`
+  `"key": "window.navigator.language"`
+`}`
+
+
 
 ## Metric configuration Structure
 The configuration json supports the creation of metrics through a hierarchical structure that serves multiple purposes. Each level in this hierarchy may either represent a value/availability of data or a mechanism to support inheritance. 
 
-The minimal requirements for any metric are to specify how and where a value 
-
 ### Hierarchical Structure Evaluation
-The main mechanism for structuring metrics is through the [apply](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) attribute. Each object inside the apply array represent children of the current metric. 
+The main mechanism for structuring metrics is through the [apply](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) attribute. Each object inside the apply array represent children of the current metric. If any level has a `source`, and `key`, the children will not be evaluated until the `key` is present within the `source`.
+
+For example: If you wanted to see if 
 
 
 ### [Inheritance](Inheritance)
