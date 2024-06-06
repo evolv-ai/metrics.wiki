@@ -66,12 +66,14 @@ Inheritance is the idea of passing down common information (defined as attribute
 ## Helpful links on metric configurations
 - [Attributes](Attributes)
 - [Sources](https://github.com/evolv-ai/metrics/wiki/Attribute:-source)
-- [Cookbook Examples](Cookbook-Examples)
+- [Setting up Evolv event](Setup-event)
+- [Setting up Evolv audience](Setup-audience)- [Cookbook Examples](Cookbook-Examples)
 - [Macros](Macros)
 - [Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
+- [Best Practices and Things to Avoid](Best-Practices)
 - [Diagnosing](Diagnosing)
-- [Setting up Evolv event](Setup-event)
-- [Setting up Evolv audience](Setup-audience)
+- [Releases Notes](Release-Notes)
+
 
 
 
