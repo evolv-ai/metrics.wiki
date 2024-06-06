@@ -28,18 +28,11 @@
 
 ## [1.4.2] - 2024-05-14
 
-> Description
-
-### New Features
-* 
-* 
+> Bug fixes
 
 ### Fixes
-* 
-* 
+fix bug when combining use of combination and extract in same metric
 
-### Migration
-* 
 
 ## [1.4.1] - 2024-05-14
 
