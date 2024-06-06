@@ -71,7 +71,7 @@
 ### Migration
 * 
 
-## [1.3.1] - 2024-04-26
+## [1.3.1] - 2024-04-15
 
 >
 
@@ -85,7 +85,7 @@
 * 
 
 
-## [1.3.0] - 2024-04-26
+## [1.3.0] - 2024-04-02
 
 >
 
@@ -98,22 +98,7 @@
 ### Migration
 * 
 
-## [1.2.2] - 2024-04-26
-
->
-
-### New Features
-* 
-
-### Fixes
-* 
-
-### Migration
-* 
-
-
-## [1.2.1] - 2024-04-26
-
+## [1.2.2] - 2024-04-01
 
 >
 
@@ -127,65 +112,7 @@
 * 
 
 
-## [1.2.0] - 2024-04-26
-
->
-
-### New Features
-* 
-
-### Fixes
-* 
-
-### Migration
-* 
-
-
-## [1.1.2] - 2024-04-26
-
-> Description
-
->
-
-### New Features
-* 
-
-### Fixes
-* 
-
-### Migration
-* 
-
-
-## [1.1.1] - 2024-04-26
-
->
-
-### New Features
-* 
-
-### Fixes
-* 
-
-### Migration
-* 
-
-
-## [1.1.0] - 2024-04-26
-
->
-
-### New Features
-* 
-
-### Fixes
-* 
-
-### Migration
-* 
-
-
-## [1.0.1] - 2024-04-26
+## [1.2.1] - 2024-03-29
 
 
 >
@@ -200,9 +127,36 @@
 * 
 
 
-## [1.0.0] - 2024-04-26
+## [1.2.0] - 2024-03-15
 
-> Description
+>
+
+### New Features
+* 
+
+### Fixes
+* fix bug associated with async based `expression`
+
+### Migration
+* 
+
+
+## [1.1.2] - 2024-03-13
+
+> Support additional options for cache resolution
+
+
+### New Features
+* added new `concatenate` option for array based cache resolution
+
+### Fixes
+* 
+
+### Migration
+* 
+
+
+## [1.1.1] - 2024-03-07
 
 >
 
@@ -216,8 +170,51 @@
 * 
 
 
+## [1.1.0] - 2024-03-05
 
-## [0.12.0] - 2024-04-26
+> Support new cache resolution options
+
+### New Features
+* Added cache resolutions for boolean (and, or), 
+
+### Fixes
+* 
+
+### Migration
+* 
+
+
+## [1.0.1] - 2024-03-01
+> Automatically convert `storage` items to json if used with `extract`. This allows json stored in 
+
+### New Features
+*
+
+### Fixes
+* 
+
+### Migration
+* 
+
+
+## [1.0.0] - 2024-02-08
+
+>  `eval-now` attribute is no longer needed. All levels are evaluated before processing children.
+> 
+
+### New Features
+* `expression` supports async invocation via `on` attribute
+
+### Fixes
+* 
+
+### Migration
+* `eval-now` is no longer needed and is automatically applied
+* `async-expression` is not longer needed. Use `expression` instead
+
+
+
+## [0.12.0] - 2023-12-07
 
 >
 
@@ -225,7 +222,8 @@
 * 
 
 ### Fixes
-* 
+* Allow nested conditionals to be nested and driven on single event source - used by segment integrations
+
 
 ### Migration
 * 
