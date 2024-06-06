@@ -5,13 +5,11 @@
 
 ## [1.4.4] - 2024-05-21
 
-> 
-
-### New Features
-* 
+> Bug fixes
 
 ### Fixes
-* 
+* fix bug when combining use of `combination` and `extract` in same metric
+* fix when using `attribute` with extract
 
 ### Migration
 * 
@@ -20,11 +18,10 @@
 
 > Description
 
-### New Features
-* 
 
 ### Fixes
-* 
+* fix bug when combining use of `combination` and `extract` in same metric
+
 
 ### Migration
 * 
@@ -48,22 +45,15 @@
 
 >
 
-### New Features
-* 
-
 ### Fixes
-* 
+* Stop duplicated processing for spa routes that use replaceState and do not change the url
 
-### Migration
-* 
- 
 
 ## [1.4.0] - 2024-04-26
-
 >
 
 ### New Features
-* 
+* support mapping object to array in expressions via `:values`
 
 ### Fixes
 * 
