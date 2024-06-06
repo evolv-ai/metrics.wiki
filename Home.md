@@ -86,7 +86,8 @@ These attributes are to be used at the leaf level only:
 ## Helpful links on metric configurations
 - [Sources](https://github.com/evolv-ai/metrics/wiki/Attribute:-source)
 - [Setting up Evolv event](Setup-event)
-- [Setting up Evolv audience](Setup-audience)- [Cookbook Examples](Cookbook-Examples)
+- [Setting up Evolv audience](Setup-audience)
+- [Cookbook Examples](Cookbook-Examples)
 - [Guidelines](Guidelines)
 - [Integration vs Environment Configuration](Integration-vs-Environment-Configurations)
 - [Macros](Macros)
