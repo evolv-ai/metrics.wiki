@@ -63,8 +63,27 @@ Inheritance is the idea of passing down common information (defined as attribute
 * [poll](https://github.com/evolv-ai/metrics/wiki/Attribute:-poll) - Allows the system to wait for some period of time and coninue trying to extract a value.
 
 
+### In place [Additianoal Attributes](Attributes)
+The following attributes are not inherited, but instead used to evaluate before evaluating children:
+
+* [when](https://github.com/evolv-ai/metrics/wiki/Attribute:-when) - is used to specify that the metric (or sub-metrics) have to meet the condition before they are to be applied
+* [apply](https://github.com/evolv-ai/metrics/wiki/Attribute:-apply) - indicates that the current metric is abstract and its content should be passed to the metrics in the `apply` array
+
+Note: The inherited attributes can be used in place as well.
+
+
+### Final [Attributes](Attributes)
+These attributes are to be used at the leaf level only:
+
+* [value](https://github.com/evolv-ai/metrics/wiki/Attribute:-value) - Specifies an explicit value when using action `bind`
+* [storage](https://github.com/evolv-ai/metrics/wiki/Attribute:-storage) - specifies that the value of a `bind` action should be cached for reference on downline pages
+* [map](https://github.com/evolv-ai/metrics/wiki/Attribute:-map) - specifies value options when the value extracted needs further mapping
+* [default](https://github.com/evolv-ai/metrics/wiki/Attribute:-default) - specifies the value to bind to a metric when it is unable to find the value indicated by `key`
+* [extract](https://github.com/evolv-ai/metrics/wiki/Attribute:-extract) - provides mechanism to extract out values from an object or element
+* [combination](https://github.com/evolv-ai/metrics/wiki/Attribute:-combination) - allows two numeric values to be used in calculation of value
+
+
 ## Helpful links on metric configurations
-- [Attributes](Attributes)
 - [Sources](https://github.com/evolv-ai/metrics/wiki/Attribute:-source)
 - [Setting up Evolv event](Setup-event)
 - [Setting up Evolv audience](Setup-audience)- [Cookbook Examples](Cookbook-Examples)
