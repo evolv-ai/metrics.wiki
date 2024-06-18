@@ -1,3 +1,8 @@
+## [1.5.0] - 2024-06-18
+
+> Added new 'subscribe' attribute. Its expected value is an object that mirrors the 'poll' attribute. The big difference is that subscribe will pickup more than 1 value during the duration and poll will stop on the first valid value it finds during the duration.
+
+
 ## [1.4.5] - 2024-06-06
 
 > Documentation Update - No software changes
