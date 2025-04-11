@@ -8,6 +8,7 @@ This supports a metric to allocate a visitor a distribution value. This distribu
 ```
 {
     "tag": "distribution",
+    "action": "bind",
     "source": "extension",
     "key": "distribution",
     "type": "number",
