@@ -61,3 +61,5 @@ An example for page extension is when setting up for Exit Intent and using macro
   ]
 }
 ```
+
+See: [Extension: page](https://github.com/evolv-ai/metrics/wiki/Extensions:-page)
