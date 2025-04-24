@@ -16,7 +16,7 @@ https://github.com/evolv-ai/metrics/wiki/Source:-expression
 
 ## [1.8.0] - 2025-02-22
 
-Allow `storage` attribute to be inherited. This was used to cache different metrics to same keyed storage location
+> Allow `storage` attribute to be inherited. This was used to cache different metrics to same keyed storage location
 
 ## [1.7.2] - 2024-11-04
 
