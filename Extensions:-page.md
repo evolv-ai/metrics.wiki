@@ -4,9 +4,8 @@ The page extension provides mechanism/source to construct parameterized macro ev
 Macro | Description
 -- | -- 
 scroll:\<option>:\<speed/distance> | Activates on scroll distance or scroll speed. 
-mouseexit:\<area>:\<distance> | parameter is index for the array
-idle:\<duration>              | for getting the sum of numeric values embedded in the array elements. Does not take parameter
-
+mouseexit:\<area>:\<distance> | Activates on mouse exiting off page - can specify specific area of page.
+idle:\<duration>              | Activates page based on idle duration in ms.
 
 ### scroll
 ##### speed
