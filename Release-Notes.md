@@ -1,3 +1,31 @@
+## [1.11.0] - 2025-04-23
+
+> Add support for Extension Page to handle new macro events `scroll`, `mouseexit`, and `idle`. 
+https://github.com/evolv-ai/metrics/wiki/Extensions:-page
+
+
+## [1.10.0] - 2025-04-04
+
+> Added Expression support for infix numeric operations.
+https://github.com/evolv-ai/metrics/wiki/Source:-expression
+
+## [1.9.0] - 2025-02-22
+
+> Added Expression support for filter to conditionally filter arrays based on attributes.
+https://github.com/evolv-ai/metrics/wiki/Source:-expression
+
+## [1.8.0] - 2025-02-22
+
+Allow `storage` attribute to be inherited. This was used to cache different metrics to same keyed storage location
+
+## [1.7.2] - 2024-11-04
+
+> Cleanup class names in dom
+
+## [1.7.0] - 2024-11-04
+
+> Support cookie store 
+
 ## [1.5.0] - 2024-06-18
 
 > Added new 'subscribe' attribute. Its expected value is an object that mirrors the 'poll' attribute. The big difference is that subscribe will pickup more than 1 value during the duration and poll will stop on the first valid value it finds during the duration.
