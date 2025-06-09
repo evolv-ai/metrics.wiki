@@ -91,7 +91,7 @@ Here is an example for of multiplying the `window.cart.count` to the `window.car
 
 If we were to combine the array operators and infix mechanism, we can do complex operations.
 
-#### Summing phone costs in cart
+#### Summing cost of all phones in cart
 
 ```
   "source": "expression",
