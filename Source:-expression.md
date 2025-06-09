@@ -56,19 +56,31 @@ Here is an example for pulling the `cartItem.amount` from each element in the da
 ```
 
 ## Infix Expression Operators
+Arithmetic operations are also available to apply to numeric values within a common object. 
+
+The syntax to specify an infix operation is to use `()` after a `.`. This indicates that the root attribute of each operand is based on the object value preceding the `.`.
+
+The following operators are supported:
+
+| Operator | Type | Description |
+| -- | -- | -- |
+| +  | number | Addition |
+| -  | number | Subtraction |
+| *  | number | Multiplication |
+| /  | number | Division |
 
 
-Operator | Type | Description
--- | -- | --
-+   | number | Addition
--      | number | Subtraction
-*    | number | Multiplication
-/ | number | Division
-
-
-Here is an example for pulling the `cartItem.amount` from each element in the dataLayer array. It will then sum the numeric values. It will ignore any element that does not contain `cartItem.amount`.
+Here is an example for of adding the `window.cart.subtotal` to the `window.cart.taxes`.
 
 ```
   "source": "expression",
-  "key": "window.dataLayer:sum.cartItem.amount"
+  "key": "window.cart.(subtotoal+taxes)"
+```
+
+
+Here is an example for of multiplying the `window.cart.count` to the `window.cart.price`.
+
+```
+  "source": "expression",
+  "key": "window.cart.(count*price)"
 ```
