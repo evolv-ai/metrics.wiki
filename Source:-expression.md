@@ -79,7 +79,7 @@ Here is an example for of adding the `window.cart.subtotal` to the `window.cart.
 ```
 
 
-Here is an example for of multiplying the `window.cart.count` to the `window.cart.price`.
+Here is an example for of multiplying the `window.cart.count` to the `window.cart.price`. This is a rather simplified usage - see next section for something more realistic.
 
 ```
   "source": "expression",
