@@ -1,11 +1,12 @@
-## [1.12.0] - 2025-04-23
+## [1.12.1] - 2025-06-04
 
-> Add support for Extension Page to handle new macro events `scroll`, `mouseexit`, and `idle`. 
-https://github.com/evolv-ai/metrics/wiki/Extensions:-page
-## [1.12.0] - 2025-04-23
+> Add support for proper-subset and proper-superset support to combinations. 
+https://github.com/evolv-ai/metrics/wiki/Attribute:-combination
 
-> Add support for Extension Page to handle new macro events `scroll`, `mouseexit`, and `idle`. 
-https://github.com/evolv-ai/metrics/wiki/Extensions:-page
+## [1.12.0] - 2025-06-04
+
+> Add support for subset and superset support to combinations. 
+https://github.com/evolv-ai/metrics/wiki/Attribute:-combination
 
 ## [1.11.0] - 2025-04-23
 
