@@ -29,8 +29,9 @@ Operator | Type | Description
 :at      | array | parameter is index for the array
 :sum     | array | for getting the sum of numeric values embedded in the array elements. Does not take parameter
 :filter  | array | for filtering the contents of an array. the ':sum' and `:join` automatically filter based on presence of chained expression to right.
-:is      | any   | takes a parameter to check conditionality against for use in `:filter`
-:promise | function | specifies how async function is invoked.
+:keys    | object | returns an array of all keys of the object
+:values  | object | returns an array of all values (equivalent to object[key]) of the object
+:promise | function | specifies how async function is invoked. note: only used for async functions and must be accompanied with an `on` binding.
 
 
 
