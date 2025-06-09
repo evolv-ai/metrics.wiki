@@ -88,7 +88,7 @@ Here is an example for of multiplying the `window.cart.count` to the `window.car
 
 ## Complex Examples
 
-If we were to combine the above features, we can do complex operations.
+If we were to combine the array operators and infix mechanism, we can do complex operations.
 
 ### Summing phone costs in cart
 
