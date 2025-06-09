@@ -60,8 +60,15 @@ Here is an example for pulling the `cartItem.amount` from each element in the da
 
 Operator | Type | Description
 -- | -- | --
-+   | number | parameter is delemeter for the join 
--      | number | parameter is index for the array
-*    | number | for getting the sum of numeric values embedded in the array elements. Does not take parameter
-/ | number | for filtering the contents of an array. the ':sum' and `:join` automatically filter based on presence of chained expression to right.
++   | number | Addition
+-      | number | Subtraction
+*    | number | Multiplication
+/ | number | Division
 
+
+Here is an example for pulling the `cartItem.amount` from each element in the dataLayer array. It will then sum the numeric values. It will ignore any element that does not contain `cartItem.amount`.
+
+```
+  "source": "expression",
+  "key": "window.dataLayer:sum.cartItem.amount"
+```
