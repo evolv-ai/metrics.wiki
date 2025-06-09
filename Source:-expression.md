@@ -18,7 +18,7 @@ Here is an example of an async call for checking events on the `document` object
   "on": "my-event-ondocument"
 ```
 
-## Operators
+## Macro Operators
 Expressions can include special operators defined by `:`. Whenever these are used, they are specific to the type of value to the prior part of the expression. The following operators are supported:
 
 
@@ -48,4 +48,20 @@ Here is an example for pulling the `cartItem.amount` from each element in the da
   "key": "window.dataLayer:sum.cartItem.amount"
 ```
 
+Here is an example for pulling the `cartItem.amount` from each element in the dataLayer array. It will then sum the numeric values. It will ignore any element that does not contain `cartItem.amount`.
+
+```
+  "source": "expression",
+  "key": "window.dataLayer:sum.cartItem.amount"
+```
+
+## Infix Expression Operators
+
+
+Operator | Type | Description
+-- | -- | --
++   | number | parameter is delemeter for the join 
+-      | number | parameter is index for the array
+*    | number | for getting the sum of numeric values embedded in the array elements. Does not take parameter
+/ | number | for filtering the contents of an array. the ':sum' and `:join` automatically filter based on presence of chained expression to right.
 
