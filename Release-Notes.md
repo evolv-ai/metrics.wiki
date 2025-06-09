@@ -54,20 +54,13 @@ https://github.com/evolv-ai/metrics/wiki/Source:-expression
 * fix bug when combining use of `combination` and `extract` in same metric
 * fix when using `attribute` with extract
 
-### Migration
-* 
-
 ## [1.4.3] - 2024-04-15
 
-> Description
-
+> Bug Fixes
 
 ### Fixes
 * fix bug when combining use of `combination` and `extract` in same metric
 
-
-### Migration
-* 
 
 ## [1.4.2] - 2024-05-14
 
@@ -86,28 +79,16 @@ fix bug when combining use of combination and extract in same metric
 
 
 ## [1.4.0] - 2024-04-26
->
 
 ### New Features
 * support mapping object to array in expressions via `:values`
 
-### Fixes
-* 
-
-### Migration
-* 
 
 ## [1.3.1] - 2024-04-15
 
 >
 
-### New Features
-* 
-
 ### Fixes
-* 
-
-### Migration
 * 
 
 
@@ -121,9 +102,6 @@ fix bug when combining use of combination and extract in same metric
 ### Fixes
 * 
 
-### Migration
-* 
-
 ## [1.2.2] - 2024-04-01
 
 >
@@ -134,12 +112,7 @@ fix bug when combining use of combination and extract in same metric
 ### Fixes
 * 
 
-### Migration
-* 
-
-
 ## [1.2.1] - 2024-03-29
-
 
 >
 
@@ -148,10 +121,6 @@ fix bug when combining use of combination and extract in same metric
 
 ### Fixes
 * 
-
-### Migration
-* 
-
 
 ## [1.2.0] - 2024-03-15
 
@@ -162,9 +131,6 @@ fix bug when combining use of combination and extract in same metric
 
 ### Fixes
 * fix bug associated with async based `expression`
-
-### Migration
-* 
 
 
 ## [1.1.2] - 2024-03-13
@@ -178,9 +144,6 @@ fix bug when combining use of combination and extract in same metric
 ### Fixes
 * 
 
-### Migration
-* 
-
 
 ## [1.1.1] - 2024-03-07
 
@@ -192,8 +155,6 @@ fix bug when combining use of combination and extract in same metric
 ### Fixes
 * 
 
-### Migration
-* 
 
 
 ## [1.1.0] - 2024-03-05
@@ -202,12 +163,6 @@ fix bug when combining use of combination and extract in same metric
 
 ### New Features
 * Added cache resolutions for boolean (and, or), 
-
-### Fixes
-* 
-
-### Migration
-* 
 
 
 ## [1.0.1] - 2024-03-01
