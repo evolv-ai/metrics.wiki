@@ -13,7 +13,7 @@ To define an event metric the [tag](https://github.com/evolv-ai/metrics/wiki/Att
 ```
 
 ## Audience Attribute
-To define an audience attribute metric the [tag](https://github.com/evolv-ai/metrics/wiki/Attribute:-tag) will be used to specify the audience filed (it is recommended that you structure your fields with '.' delimiters). In addition, you will need to specify a [source](https://github.com/evolv-ai/metrics/wiki/Attribute:-source) to let the integration know where to pull the value from as well as specifying a [key](https://github.com/evolv-ai/metrics/wiki/Attribute:-key) to indicate what specific source you want to get the value from. A simple example of a audience value would be:
+To define an audience attribute metric the [tag](https://github.com/evolv-ai/metrics/wiki/Attribute:-tag) will be used to specify the audience filed (it is recommended that you structure your fields with '.' delimiters). In addition, you will need to specify a [source](https://github.com/evolv-ai/metrics/wiki/Attribute:-source) to let the integration know how to access or interpret the value as well as specifying a [key](https://github.com/evolv-ai/metrics/wiki/Attribute:-key) to indicate which specific source you want to get the value from. A simple example of a audience value would be:
 
 ```
 {
